@@ -1,3 +1,5 @@
+[![Microstock and the Race to the Bottom: A History of Microstock Photography and the Arithmetic That Followed](./book/microstock-race-to-the-bottom-social-1280x640.jpg)](https://github.com/vkorost/microstock-race-to-the-bottom/releases/latest)
+
 # Microstock and the Race to the Bottom
 
 **A History of Microstock Photography and the Arithmetic That Followed**
